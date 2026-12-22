@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/epub-sync-player-public/sw.js', { scope: '/epub-sync-player-public/' })})}
